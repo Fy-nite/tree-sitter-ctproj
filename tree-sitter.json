@@ -1,0 +1,26 @@
+{
+  "grammars": [
+    {
+      "name": "ctproj",
+      "scope": "source.ctproj",
+      "file-types": ["ctproj"],
+      "injection-regex": "^ctproj$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Contract project files (.ctproj)",
+    "links": {
+      "repository": "https://github.com/contractir/ContractIR"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "node": false,
+    "python": false,
+    "rust": false,
+    "go": false,
+    "swift": false
+  }
+}
